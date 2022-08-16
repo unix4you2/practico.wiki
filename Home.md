@@ -1,6 +1,10 @@
-![p0](https://user-images.githubusercontent.com/2445412/184547788-fddd6593-b939-436d-8a5b-b07cd33e4669.png)
-Construya aplicaciones web y móviles en minutos con…
-![p1](https://user-images.githubusercontent.com/2445412/184547798-6fba3112-61b0-4055-aa4d-8ac40f8c4910.png)
+
+<img src="https://user-images.githubusercontent.com/2445412/184547788-fddd6593-b939-436d-8a5b-b07cd33e4669.png" width="10%" height="10%" />
+
+**Construya aplicaciones web y móviles en minutos con…**
+
+<img src="https://user-images.githubusercontent.com/2445412/184547798-6fba3112-61b0-4055-aa4d-8ac40f8c4910.png" width="50%" height="50%" />
+
 La guía total
 Versión 14.3
 Trucos y funciones del Framework para obtener el máximo provecho
