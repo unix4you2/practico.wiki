@@ -1,48 +1,24 @@
-<!DOCTYPE html>
-<html>
-<head>
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 7.3.4.2 (Linux)"/>
-	<style type="text/css">
-		@page { size: 21cm 29.7cm; margin: 2cm }
-		p { line-height: 115%; margin-bottom: 0.25cm; background: transparent }
-		a:link { color: #000080; so-language: zxx; text-decoration: underline }
-		a:visited { color: #800000; so-language: zxx; text-decoration: underline }
-		a.sdfootnoteanc { font-size: 57% }
-	</style>
-</head>
-<body lang="es" link="#000080" vlink="#800000" dir="ltr"><p align="center" style="page-break-inside: auto; orphans: 0; widows: 0; margin-bottom: 0cm; border: none; padding: 0cm; page-break-before: auto; page-break-after: auto">
-<font color="#999999"><font size="4" style="font-size: 14pt"><i><b>AVISOS
-DE COPYRIGHT</b></i></font></font></p>
-<p style="orphans: 0; widows: 0; margin-bottom: 0cm; border: none; padding: 0cm; page-break-before: auto; page-break-after: auto">
-<br/>
 
-</p>
+**AVISOS DE COPYRIGHT**
 
 
-![p2](https://user-images.githubusercontent.com/2445412/184547972-81bde9f7-565f-40be-ad91-9bbf01673f79.png)
-  | Licencia GNU FDL 1.3 			 			Se garantiza permiso para copiar, distribuir y modificar este 			documento según los términos de la GNU Free Documentation 			License, Version 1.31 			o cualquiera posteriormente publicada por la Free Software 			Foundation, sin secciones invariantes ni textos de cubierta 			delantera o trasera. Una copia de la licencia puede ser encontrada 			como recurso en línea por medio de 			este 			enlace.
--- | --
+<img src="https://user-images.githubusercontent.com/2445412/184910888-eddaf13b-b51f-46d3-af20-ab12d1b0a344.png"  width=100 height=100 />
 
 
+**Licencia GNU FDL 1.3**
 
-<p style="orphans: 0; widows: 0; margin-bottom: 0cm; border: none; padding: 0cm; page-break-before: auto; page-break-after: auto">
-<br/>
+> Se garantiza permiso para copiar, distribuir y modificar este documento según los términos de la GNU Free Documentation License, Version 1.3 [1] o cualquiera posteriormente publicada por la Free Software Foundation, sin secciones invariantes ni textos de cubierta delantera o trasera. Una copia de la licencia puede ser encontrada como recurso en línea por medio de [este enlace](http://www.gnu.org/licenses/fdl-1.3.html).
 
-</p>
-<p style="page-break-inside: auto; orphans: 0; widows: 0; margin-bottom: 0cm; border: none; padding: 0cm; page-break-after: auto">
-<br/>
-
-</p>
-<div id="sdfootnote1"><p style="line-height: 100%; margin-bottom: 0cm; border: none; padding: 0cm; page-break-before: always; page-break-after: auto">
-	<font size="2"><a class="sdfootnotesym" name="sdfootnote1sym" href="#sdfootnote1anc">1</a>Licencia
-	GNU FDL versión 1.3.  Free Software Foundation.  Disponible en
-	http://www.gnu.org/licenses/fdl-1.3.html</font></p>
-</div>
-</body>
-</html>�AVISOS DE COPYRIGHT
+Práctico es un proyecto de Software Libre publicado bajo licencia GNU GPL v2  para la creación de aplicaciones web de una manera completamente visual y rápida.
 
 
-Licencia GNU FDL 1.3
-Se garantiza permiso para copiar, distribuir y modificar este documento según los términos de la GNU Free Documentation License, Version [1](https://github.com/unix4you2/practico/wiki/_new#sdfootnote1sym).31 o cualquiera posteriormente publicada por la Free Software Foundation, sin secciones invariantes ni textos de cubierta delantera o trasera. Una copia de la licencia puede ser encontrada como recurso en línea por medio de [este enlace](http://www.gnu.org/licenses/fdl-1.3.html).
+En resumen, esta licencia permite que usted utilice la herramienta en cualquier entorno, personal o empresarial y con cualquier finalidad.
+
+
+Toda la documentación del proyecto se encuentra liberada bajo licencia GFDL.  De acuerdo a la nota que inicia esta página.
+
+
+Otras licencias compatibles de software, recursos multimedia, documentación y otras utilizadas por la herramienta pueden ser encontradas en el archivo AUTHORS del paquete de instalación.
+
+
+[1] Licencia GNU FDL versión 1.3.  Free Software Foundation.  Disponible en http://www.gnu.org/licenses/fdl-1.3.html
